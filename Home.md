@@ -16,5 +16,8 @@ Welcome to the Cpp-Concurrency-in-Action wiki!
 ###  std::result_of
 http://www.cplusplus.com/reference/type_traits/result_of/?kw=result_of
 
+### std::packaged_task
+http://www.cplusplus.com/reference/future/packaged_task/
+
 
 
