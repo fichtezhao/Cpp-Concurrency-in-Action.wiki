@@ -1,6 +1,6 @@
 Welcome to the Cpp-Concurrency-in-Action wiki!
 
-
+## resources
   author website
   https://www.manning.com/books/c-plus-plus-concurrency-in-action
  
@@ -9,6 +9,13 @@ Welcome to the Cpp-Concurrency-in-Action wiki!
 
  learn C++11/14
  http://www.bogotobogo.com/cplusplus/C11
+
+
+
+## basic knowledges
+
+std::result_of
+http://www.cplusplus.com/reference/type_traits/result_of/?kw=result_of
 
 
 
