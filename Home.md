@@ -13,7 +13,7 @@ Welcome to the Cpp-Concurrency-in-Action wiki!
 
 
 ## basic knowledges
- std::result_of
+###  std::result_of
 http://www.cplusplus.com/reference/type_traits/result_of/?kw=result_of
 
 
