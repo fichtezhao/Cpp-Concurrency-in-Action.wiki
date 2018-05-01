@@ -1,15 +1,17 @@
 Welcome to the Cpp-Concurrency-in-Action wiki!
 
 ## resources
-  author website
+  ### author website
   https://www.manning.com/books/c-plus-plus-concurrency-in-action
  
-  src code
+  ### src code
   https://github.com/bsmr-c-cpp/Cpp-Concurrency-in-Action
 
- learn C++11/14
+ ### learn C++11/14
  http://www.bogotobogo.com/cplusplus/C11
 
+### Video
+https://m.youtube.com/watch?v=LL8wkskDlbs
 
 
 ## basic knowledges
