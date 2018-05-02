@@ -13,6 +13,9 @@ Welcome to the Cpp-Concurrency-in-Action wiki!
 ### Video
 https://m.youtube.com/watch?v=LL8wkskDlbs
 
+##cv vs fhture
+.....
+
 
 ## basic knowledges
 ###  std::result_of
