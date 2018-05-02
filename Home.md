@@ -18,8 +18,11 @@ https://m.youtube.com/watch?v=LL8wkskDlbs
 ###  std::result_of
 http://www.cplusplus.com/reference/type_traits/result_of/?kw=result_of
 
-### std::packaged_task
+##std::packaged_task
 http://www.cplusplus.com/reference/future/packaged_task/
+It is a wrapper with async state to future, which wrap a callable element.
+_Std::function, no async state to be transfered_
+
 
 
 ## Promise
